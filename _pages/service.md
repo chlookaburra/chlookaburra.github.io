@@ -11,9 +11,13 @@ permalink: /service/
 - Annals of Biomedical Engineering (ABME)
 - Cardiovascular Engineering and Technology (CVET)
 - Computational Methods in Applied Mechanics and Engineering (CMAME)
+- Royal Society Open Science (RSOS)
 
 **Judge/panel**
 - Poster judge (by invitation), Stanford Cardiovascular Research Symposium (2026)
+
+**Minisymposium organization**
+- Main Organizer, 19th U.S. National Congress on Computational Mechanics: Modeling the Physical World in the Age of AI (USNCCM19): "Computational Modeling and Physics-Informed AI for Personalized Medicine"
 
 </div>
 
@@ -23,8 +27,27 @@ permalink: /service/
 
 **Teaching Assistant, Computational Modeling in the Cardiovascular System (ME285), Stanford** (Fall 2026)
 
-- (Upcoming) Hosted weekly office hours and created/graded homework and solutions. 
+- Hosted weekly office hours and created/graded homework and solutions. 
 - Topics covered: incompressible computational fluid dynamics, lumped parameter models, patient specific modeling with finite elements, uncertainty quantification.
+
+**Guest lectures**, ME/BIOE285: Computational Modeling in the Cardiovascular System, Stanford 2026
+- "Running CFD simulations on HPC resources"
+- "Generating and running CFD simulations with 3D Slicer-SimVascular"
+- "Anatomical model segmentation with 3D Slicer"
+
+**Tutorial**, Cardiovascular Biomechanics Computation Laboratory, Stanford 2025
+- "Boundary condition tuning with svSuperEstimator"
+
+**Teaching Assistant, Dimensional and Data Analyses in Engineering (ME40), Caltech** (Fall 2021)
+
+- Hosted weekly office hours, graded homework, and created solutions.
+- Topics covered: Buckingham Pi theorem, random variables, linear regression/least-squares, principal components, spectral/Fourier analysis
+
+</div>
+
+<div class="section-card">
+
+<h3>Mentoring</h3>
 
 **Undergraduate Project Co-Supervision, Stanford** (Spring 2026 - Summer 2026)
 
@@ -41,11 +64,6 @@ permalink: /service/
 **Undergraduate Project Supervision, Caltech** (Summer 2023)
 
 - WAVE Fellow, Project: ``Optimize Burst Wave Lithotripsy: MFC and Strain Energy''
-
-**Teaching Assistant, Dimensional and Data Analyses in Engineering (ME40), Caltech** (Fall 2021)
-
-- Hosted weekly office hours, graded homework, and created solutions.
-- Topics covered: Buckingham Pi theorem, random variables, linear regression/least-squares, principal components, spectral/Fourier analysis
 
 </div>
 

@@ -11,11 +11,13 @@ permalink: /talks/
 
 <h3>Invited Lectures and Workshops</h3>
 <ul class="talk-list">
-    <li><strong>C. Choi</strong>. "Boundary condition tuning with svSuperEstimator." <em>Cardiovascular Biomechanics Computation Laboratory</em>, Stanford University, Jan 2025.</li>
+    <li><strong>C. Choi</strong>. "GPU-accelerated svZeroDSolver with NVIDIA Warp." <em>CHOP-Stanford-NVIDIA: Pediatric Cardiac Modeling Technical Workshop</em>, Children's Hospital of Philadelphia (CHOP), Nov 2026.</li>
 </ul>
 
 <h3>Conferences</h3>
 <ul class="talk-list">
+
+  <li> <strong>C. Choi</strong>, Z. Hu, A. Brown, J. Hwang, S. Gurung, S. Dave, D. Parker, A. Reed, S. Maskatia, &amp; A. L. Marsden. “An uncertainty-aware end-to-end clinical workflow for physiologic Fontan models.” <em>Pediatric to Adult Cardio A. I. Conference: Digital Twins</em>, Austin, TX, Dec 2026. </li>
 
   <li> <strong>C. Choi</strong>, D. E. Schiavazzi, &amp; A. L. Marsden. “Uncertainty-aware amortized inference of physiologic boundary conditions.” <em>8th Annual Cardiac Imaging, Mechanics, and Modeling (CIM2)</em>, Stanford University, Palo Alto, CA, August 2026. </li>
 

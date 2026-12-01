@@ -38,12 +38,18 @@ permalink: /about/
 **Graduate researcher, Stanford University** (2023–present)
 
 - Adviser: [Alison Marsden](https://profiles.stanford.edu/alison-marsden), Co-adviser: [Gianluca Iaccarino](https://profiles.stanford.edu/gianluca-iaccarino)
-- Developing multi-fidelity parameter estimation methods for interventional planning of peripheral pulmonary artery stenosis (PPAS).
+- Secured $70,676 in competitive funding from the American Heart Association Predoctoral Fellowship for ``Amortized inference of pulmonary hemodynamics for real-time pediatric interventional planning'' in collaboration with Daniele Schiavazzi (Notre Dame) and Jeffrey Feinstein (clinical collaborator).
+- Nominated and selected as a Rising Star in Mechanical Engineering 2026.
+- Technical lead for Mussallem Congenital Heart Disease (CHD) Alliance to  personalize Fontan physiology.
+- Main collaborator with NVIDIA Warp team to accelerate reduced-order models and point cloud encoder training.
+- Constructed deep generative models conditioned on point cloud geometry and clinical data to perform data-driven amortized inference of physiologic boundary conditions, inflows, and geometry.
+- Leveraged nonlinear dimensionality reduction via neural networks to learn model discrepancy and Bayesian inference to predict distributions of physiologic boundary conditions.
+- Mentored two undergraduate summer projects, one visiting PhD research project, and one undergraduate honors thesis.
 
 **Undergraduate researcher (senior thesis), California Institute of Technology** (2022-23)
 
 - Adviser: [Tim Colonius](https://www.eas.caltech.edu/people/colonius)
-- Developed a two-dimensional data-driven reduced-order model of burst-wave lithotripsy to determine optimal frequencies to break kidney stones
+- Developed a two-dimensional data-driven reduced-order model of burst-wave lithotripsy to determine optimal frequencies to break kidney stones. Mentored an undergraduate student to contribute to this work.
 - Thesis: Towards a Reduced-Order Model of Burst-Wave Lithotripsy
 
 **Undergraduate summer research fellow, Massachusetts Institute of Technology** (Summer 2022)

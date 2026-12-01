@@ -19,4 +19,8 @@ permalink: /publications/
 
 {% bibliography --query @incollection %}
 
+<h3>Manuscripts in Preparation</h3>
+
+{% bibliography --query @unpublished[status=inprep] %}
+
 </div>
