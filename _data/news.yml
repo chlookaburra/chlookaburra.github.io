@@ -1,6 +1,9 @@
 # News items shown on the home page sidebar.
 # The 3 most recent are shown; all appear on /allnews.
 # Each entry needs: date, headline
+- date: 24-25 Sept, 2026
+  headline: "Selected as a Rising Star in Mechanical Engineering at Stanford University"
+
 - date: 23 June, 2026
   headline: "Won the CMBE Travel Grant Award at the 9th International Conference on Computational and Mathematical Biomedical Engineering (CMBE2026)"
 
