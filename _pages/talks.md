@@ -9,7 +9,7 @@ permalink: /talks/
 
 <div class="section-card">
 
-<h3>Invited Lectures and Workshops</h3>
+<h3>Invited Talks and Workshops</h3>
 <ul class="talk-list">
     <li><strong>C. Choi</strong>. "GPU-accelerated svZeroDSolver with NVIDIA Warp." <em>CHOP-Stanford-NVIDIA: Pediatric Cardiac Modeling Technical Workshop</em>, Children's Hospital of Philadelphia (CHOP), Nov 2026.</li>
 </ul>
